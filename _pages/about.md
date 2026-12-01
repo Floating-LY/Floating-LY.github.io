@@ -63,7 +63,7 @@ Beyond cloud infrastructure, my techniques have been applied to:
 ### 2025
 
 - Zhemeng Yu, **Yang Luo**, Yucen Gao, Yinbo Sun, Xiaofeng Gao, Lintao Ma, Guihai Chen. **CausalScaler: A Causality-Driven Autoscaling Framework for the Cloud**. *DASFAA (4)*, 2025. **CCF-B**: 488-498
-- Jiale Zhang, **Yang Luo**, Yunlong Cheng, Leixia Wang, Xiaofeng Gao, Xiaochun Yang, Guihai Chen. **Timely Watchers: Cost-Effective Schedule for Urban Sensor Patrols**. *International Workshop on Web-Age Information Management (WASA)*, 2025. **CCF-C** 🏆 *Best Paper Award*
+- Jiale Zhang, **Yang Luo**, Yunlong Cheng, Leixia Wang, Xiaofeng Gao, Xiaochun Yang, Guihai Chen. **Timely Watchers: Cost-Effective Schedule for Urban Sensor Patrols**. *Wireless Algorithms, Systems, and Applications (WASA)*, 2025. **CCF-C** 🏆 *Best Paper Award*
 
 ### 2024
 
