@@ -14,6 +14,7 @@ I am a Ph.D. candidate in the School of Computer Science and Engineering at Shan
 My research sits at the intersection of time series analysis, service resource scheduling, and data mining. I focus on translating advanced forecasting and scheduling algorithms into deployable systems that address critical industrial pain points in high-performance cloud service systems, urban computing, and advanced manufacturing.
 
 ## 📰 News
+- 2026.12: Our paper "Predicting Mobile Misconduct in Smart Cities: A Meteorology-Assisted Spatio-Temporal Approach" is accepted by IEEE Transactions on Mobile Computing (TMC). **CCF-A**
 - 2026.10: Our the paper "多模态数据融合的制造质量异常检测方法 (A Multimodal Data Fusion Method for Manufacturing Quality Anomaly Detection)"is accepted by 软件学报 (Journal of Software). **CCF-A / T1**
 - 2026.09: Join Tencent Technology and Engineering Group (TEG) – Hunyuan​ as a research intern, focusing on resource management and optimization for large-scale AI workloads.
 - 2026.08: Receive the Best Paper Award at KDD 2026 Workshop on Uncertainty Reasoning and Quantification in Decision Making.
@@ -51,6 +52,9 @@ Beyond cloud infrastructure, my techniques have been applied to:
 - Program Committee Member: KDD, WWW, ICDM, CIKM
 
 <h2 id="pubs">📰 Publications</h2>
+
+### 2027
+- **Yang Luo**, Kunyan Li, Xuan Wang, Yun Xiong, Xiaofeng Gao, Guihai Chen. **Predicting Mobile Misconduct in Smart Cities: A Meteorology-Assisted Spatio-Temporal Approach**. *IEEE Transactions on Mobile Computing (TMC)*, 2027. **CCF-A**
 
 ### 2026
 - **Yang Luo**, Zhaoxiang Zhang, Zhiheng Li, Yongquan Jia, Guihai Chen. **多模态数据融合的制造质量异常检测方法 (A Multimodal Data Fusion Method for Manufacturing Quality Anomaly Detection)**. *软件学报 (Journal of Software, in Chinese)*, 2026. **CCF-A / T1**
