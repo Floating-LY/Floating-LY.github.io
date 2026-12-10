@@ -16,7 +16,7 @@ My research sits at the intersection of time series analysis, service resource s
 ## 📰 News
 - 2026.12: Our paper "Predicting Mobile Misconduct in Smart Cities: A Meteorology-Assisted Spatio-Temporal Approach" is accepted by IEEE Transactions on Mobile Computing (TMC). **CCF-A**
 - 2026.10: Our the paper "多模态数据融合的制造质量异常检测方法 (A Multimodal Data Fusion Method for Manufacturing Quality Anomaly Detection)"is accepted by 软件学报 (Journal of Software). **CCF-A / T1**
-- 2026.09: Join Tencent Technology and Engineering Group (TEG) – Hunyuan​ as a research intern, focusing on resource management and optimization for large-scale AI workloads.
+- 2026.09: Join Tencent Technology and Engineering Group (TEG) – Hunyuan​ as a research intern (QingYun Program), focusing on resource management and optimization for large-scale AI workloads.
 - 2026.08: Receive the Best Paper Award at KDD 2026 Workshop on Uncertainty Reasoning and Quantification in Decision Making.
 - 2026.07: Be selected for the **Chinese Institute of Electronics - Tencent Doctoral Incentive Program** (Hunyuan Large Model Special Project, Top 44 nationwide).
 
@@ -25,7 +25,7 @@ My research sits at the intersection of time series analysis, service resource s
 I believe the ultimate value of data mining research lies in its tangible impact on real-world systems. My work follows a full-stack methodology: identifying operational bottlenecks in production environments → designing theoretically grounded predictive models → deploying and validating solutions at scale.
 
 ## 🌐 Industrial Experience
-### 🤝 LLM Evaluation Service Resource Scheduling — Tencent TEG (Hunyuan) | 2026.09 – Present
+### 🤝 LLM Evaluation Service Resource Scheduling — Tencent TEG (Hunyuan, QingYun Program) | 2026.09 – Present
   - Research intern working on **resource scheduling and management for large-scale LLM evaluation services** in Hunyuan.
   - Investigating scheduling and optimization strategies to improve GPU resource utilization and shorten evaluation turnaround across **concurrent, heterogeneous evaluation workloads**.
   - Currently in progress, with the goal of supporting faster and more cost-efficient iteration from model training to evaluation and release.
