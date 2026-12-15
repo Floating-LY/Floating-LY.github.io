@@ -8,14 +8,14 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
+  - title: "News"
+    url: /#news
+
   - title: "Publications"
     url: /#pubs
 
-  - title: "Research Projects"
-    url: /#research-projects
+  - title: "Experience"
+    url: /#experience
 
-  - title: "Education"
-    url: /#education-background
-
-  - title: "Honors & Awards"
+  - title: "Honors"
     url: /#honors-awards
