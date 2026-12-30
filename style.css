@@ -113,7 +113,7 @@ figcaption svg { width: 15px; }
 .plate .construction { stroke: var(--accent2); stroke-width: .8; opacity: .58; }
 .plate .signal { stroke: var(--signal); stroke-width: 1.6; }
 .studies h3, .other-work h3 { font: 500 clamp(20px,1.88vw,25px)/1.2 var(--serif); letter-spacing: -.03em; text-wrap: balance; margin: 21px 0 9px; }
-.studies p { font-size: 15px; line-height: 1.55; text-wrap: pretty; }
+.studies p { font-size: 15px; line-height: 1.55; text-wrap: balance; max-width: 38ch; }
 .study-papers { margin-top: 16px; align-self: start; }
 .study-papers li { border-top: 1px solid var(--line); }
 .study-papers a { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 0; font-size: 14px; line-height: 1.5; font-weight: 600; }
