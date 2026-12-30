@@ -32,10 +32,10 @@
       </a>
       <nav id="nav" aria-label="Main">
         <a href="#about">About</a>
+        <a href="#news">News</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
-        <a href="#news">News</a>
         <a href="#projects">Projects</a>
         <a href="#honors">Honors</a>
         <a href="#education">Education</a>
@@ -105,49 +105,65 @@
         </ul>
       </div>
     </section>
+    <section id="news">
+        <h2>News</h2>
+        <ul class="news">
+          <li><time>2026.12</time><span>Our paper on meteorology-assisted mobile misconduct prediction was accepted by <b>IEEE TMC</b>.</span></li>
+          <li><time>2026.10</time><span>Our paper on multimodal quality anomaly detection for manufacturing was accepted by <b>Journal of Software (软件学报)</b>.</span></li>
+          <li><time>2026.09</time><span>Joined <b>Tencent TEG, Hunyuan</b> as a research intern (QingYun Program), working on resource management for large-scale AI workloads.</span></li>
+          <li><time>2026.08</time><span>Received the <b>Best Paper Award</b> at the KDD 2026 Workshop on Uncertainty Reasoning and Quantification in Decision Making.</span></li>
+          <li><time>2026.07</time><span>Admitted to the <b>CIE-Tencent Doctoral Incentive Program</b> (Hunyuan Large Model Special Project, top 44 nationwide).</span></li>
+        </ul>
+      </section>
     <section id="research">
       <h2>Research</h2>
       <div class="studies">
         <article>
-          <svg class="diagram" viewBox="0 0 300 102" aria-hidden="true">
-            <g class="guide"><path d="M40 14v74M95 14v74M150 14v74M205 14v74M260 14v74M35 28h230M35 51h230M35 74h230"/></g>
-            <g class="solid"><rect x="40" y="21" width="68" height="14" rx="3"/><rect x="116" y="44" width="55" height="14" rx="3"/><rect x="178" y="67" width="51" height="14" rx="3"/></g>
-            <g class="pale"><rect x="116" y="21" width="87" height="14" rx="3"/><rect x="40" y="44" width="50" height="14" rx="3"/><rect x="178" y="44" width="82" height="14" rx="3"/><rect x="69" y="67" width="102" height="14" rx="3"/></g>
-            <path class="marker" d="M140 13v76"/><circle class="solid" cx="140" cy="13" r="3"/>
-          </svg>
+          <h3>LLM evaluation scheduling</h3>
           <div class="study-text">
-            <h3>LLM evaluation scheduling</h3>
-            <p>I study how job placement and request ordering affect turnaround time on shared GPU clusters.</p>
-            <a href="#experience">Tencent Hunyuan <span>↓</span></a>
+            <p>A single long request can keep an entire evaluation job waiting. I study how to place jobs and order requests so that evaluations finish sooner and GPUs spend less time idle.</p>
+            <ul class="study-papers" aria-label="Current work">
+              <li><a href="#experience"><span>Tencent Hunyuan</span><small class="ongoing">Ongoing</small></a></li>
+            </ul>
           </div>
         </article>
         <article>
-          <svg class="diagram" viewBox="0 0 300 102" aria-hidden="true">
-            <defs><g id="tile" stroke-width="1.1"><path class="pale" d="m0 0 29-13 29 13-29 13z"/><path class="side" d="M0 0v9l29 13v-9z"/><path class="solid" d="M58 0v9L29 22v-9z"/></g></defs>
-            <path class="guide" d="m27 53 100 45m-73-64 140 64M112 20l154 69M34 87l140-64M99 95l129-58M165 97l105-47"/>
-            <use href="#tile" x="50" y="59"/><use href="#tile" x="121" y="59"/><use href="#tile" x="121" y="44"/><use href="#tile" x="192" y="59"/><use href="#tile" x="192" y="44"/><use href="#tile" x="192" y="29"/>
-          </svg>
+          <h3>Inference autoscaling</h3>
           <div class="study-text">
-            <h3>Inference autoscaling</h3>
-            <p>JointScaler forecasts demand and service quality to provision CPU and GPU capacity together.</p>
-            <a href="#jointscaler">JointScaler · IJCAI 2026 <span>↓</span></a>
+            <p>When demand changes, how many CPUs and GPUs does an inference service need? I use forecasts of demand and service quality to scale both resources together.</p>
+            <ul class="study-papers" aria-label="Papers on autoscaling">
+              <li><a href="#jointscaler"><span>JointScaler</span><small>IJCAI 2026</small></a></li>
+              <li><a href="#causalscaler"><span>CausalScaler</span><small>DASFAA 2025</small></a></li>
+            </ul>
           </div>
         </article>
         <article>
-          <svg class="diagram" viewBox="0 0 300 102" aria-hidden="true">
-            <path class="guide" d="M40 16v70M95 16v70M205 16v70M260 16v70M36 28h228M36 51h228M36 74h228"/>
-            <path class="band" d="M147 54C176 32 182 7 198 14S228 52 263 14V58C226 90 208 50 194 44S166 51 147 54"/>
-            <path stroke-width="2.6" d="M37 72l12-14 10 4 14-24 10 11 12-19 13 31 9-5 14 16 16-18"/>
-            <path stroke-width="2.4" stroke-dasharray="5 5" d="M147 54C177 40 181 23 196 29S227 71 263 36"/>
-            <path class="marker" d="M147 13v76"/><circle class="solid" cx="147" cy="54" r="4"/>
-          </svg>
+          <h3>Workload forecasting</h3>
           <div class="study-text">
-            <h3>Workload forecasting</h3>
-            <p>STDPS models service dependencies and system state to predict a distribution of future workloads.</p>
-            <a href="#stdps">STDPS · IEEE TSC 2026 <span>↓</span></a>
+            <p>Traffic at one microservice often depends on what happens upstream. I use service dependencies and system state to predict both future demand and the uncertainty around it.</p>
+            <ul class="study-papers" aria-label="Papers on workload forecasting">
+              <li><a href="#stdps"><span>STDPS</span><small>TSC 2026</small></a></li>
+              <li><a href="#kdd24"><span>STAMP</span><small>KDD 2024</small></a></li>
+              <li><a href="#online-forecasting"><span>Online forecasting</span><small>TKDE 2026</small></a></li>
+              <li><a href="#microservice-indicators"><span>Microservice metrics</span><small>WWW 2026</small></a></li>
+              <li><a href="#ipoc"><span>IPOC</span><small>KDD 2023</small></a></li>
+            </ul>
           </div>
         </article>
       </div>
+      <details class="other-work">
+        <summary>More papers on time series, urban sensing and manufacturing</summary>
+        <ul class="study-papers">
+              <li><a href="#redi"><span>REDI</span><small>CIKM 2024</small></a></li>
+              <li><a href="#ride-hailing"><span>Ride-hailing demand</span><small>ICSOC 2024</small></a></li>
+              <li><a href="#mobile-misconduct"><span>Mobile misconduct</span><small>TMC 2027</small></a></li>
+              <li><a href="#mstem"><span>MSTEM</span><small>CIKM 2024</small></a></li>
+              <li><a href="#urban-events"><span>Urban event prediction</span><small>ICDM 2023</small></a></li>
+              <li><a href="#timely-watchers"><span>Timely Watchers</span><small>WASA 2025</small></a></li>
+              <li><a href="#multimodal-detection"><span>Multimodal detection</span><small>JoS 2026</small></a></li>
+              <li><a href="#dbe-net"><span>DBE-Net</span><small>UDM@KDD 2026</small></a></li>
+        </ul>
+      </details>
     </section>
     <section id="publications">
       <span id="pubs" aria-hidden="true"></span>
@@ -163,22 +179,20 @@
         <span id="count" role="status"></span>
       </div>
       <div class="pubs">
-        <article class="pub" data-first data-ccfa>
+        <article class="pub" data-first data-ccfa id="mobile-misconduct">
             <div class="venue">TMC<small>2027</small></div>
             <div class="pub-body">
               <h3>Predicting Mobile Misconduct in Smart Cities: A Meteorology-Assisted Spatio-Temporal Approach</h3>
               <p class="authors"><b>Yang Luo</b>, Kunyan Li, Xuan Wang, Yun Xiong, Xiaofeng Gao, Guihai Chen</p>
               <p class="where"><i>IEEE Transactions on Mobile Computing</i> <span class="tag a">CCF-A</span></p>
-              <div class="resources"><a href="https://scholar.google.com/scholar?q=%22Predicting+Mobile+Misconduct+in+Smart+Cities%3A+A+Meteorology-Assisted+Spatio-Temporal+Approach%22" target="_blank" rel="noopener noreferrer">Search Google Scholar <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub" data-first data-ccfa>
+        <article class="pub" data-first data-ccfa id="multimodal-detection">
             <div class="venue">JoS<small>2026</small></div>
             <div class="pub-body">
               <h3>多模态数据融合的制造质量异常检测方法 (A Multimodal Data Fusion Method for Manufacturing Quality Anomaly Detection)</h3>
               <p class="authors"><b>Yang Luo</b>, Zhaoxiang Zhang, Zhiheng Li, Yongquan Jia, Guihai Chen</p>
               <p class="where"><i>软件学报 (Journal of Software)</i> <span class="tag a">CCF-A</span> <span class="tag">T1</span></p>
-              <div class="resources"><a href="https://scholar.google.com/scholar?q=%22%E5%A4%9A%E6%A8%A1%E6%80%81%E6%95%B0%E6%8D%AE%E8%9E%8D%E5%90%88%E7%9A%84%E5%88%B6%E9%80%A0%E8%B4%A8%E9%87%8F%E5%BC%82%E5%B8%B8%E6%A3%80%E6%B5%8B%E6%96%B9%E6%B3%95%22" target="_blank" rel="noopener noreferrer">Search Google Scholar <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
         <article class="pub" data-systems id="stdps" data-first data-ccfa>
@@ -217,7 +231,7 @@
               </details>
             </div>
           </article>
-        <article class="pub" data-systems data-ccfa>
+        <article class="pub" data-systems data-ccfa id="online-forecasting">
             <div class="venue">TKDE<small>2026</small></div>
             <div class="pub-body">
               <h3>Uncertainty-Aware Online Time Series Multi-Step Forecasting Framework in Cloud Systems</h3>
@@ -226,7 +240,7 @@
               <div class="resources"><a href="https://doi.org/10.1109/TKDE.2026.3674583" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub" data-systems data-ccfa>
+        <article class="pub" data-systems data-ccfa id="microservice-indicators">
             <div class="venue">WWW<small>2026</small></div>
             <div class="pub-body">
               <h3>Macro-Micro Collaborative Learning for Logical Data Center Microservice Indicators Forecasting</h3>
@@ -235,16 +249,15 @@
               <div class="resources"><a href="https://doi.org/10.1145/3774904.3792125" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub">
+        <article class="pub" id="dbe-net">
             <div class="venue">UDM@KDD<small>2026</small></div>
             <div class="pub-body">
               <h3>DBE-Net: A Dual-dimensional Band Encoder Network for Unsupervised Anomaly Detection in Self-Piercing Riveting</h3>
               <p class="authors">Chen Hu, Yujie Wan, <b>Yang Luo</b>, Xiaofeng Gao</p>
               <p class="where"><i>KDD Workshop on Uncertainty Reasoning and Quantification in Decision Making</i> <span class="tag award">Best Paper Award</span></p>
-              <div class="resources"><a href="https://scholar.google.com/scholar?q=%22DBE-Net%3A+A+Dual-dimensional+Band+Encoder+Network+for+Unsupervised+Anomaly+Detection+in+Self-Piercing+Riveting%22" target="_blank" rel="noopener noreferrer">Search Google Scholar <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub" data-systems>
+        <article class="pub" data-systems id="causalscaler">
             <div class="venue">DASFAA<small>2025</small></div>
             <div class="pub-body">
               <h3>CausalScaler: A Causality-Driven Autoscaling Framework for the Cloud</h3>
@@ -253,7 +266,7 @@
               <div class="resources"><a href="https://doi.org/10.1007/978-981-95-4149-2_32" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub">
+        <article class="pub" id="timely-watchers">
             <div class="venue">WASA<small>2025</small></div>
             <div class="pub-body">
               <h3>Timely Watchers: Cost-Effective Schedule for Urban Sensor Patrols</h3>
@@ -280,7 +293,7 @@
               </details>
             </div>
           </article>
-        <article class="pub">
+        <article class="pub" id="ride-hailing">
             <div class="venue">ICSOC<small>2024</small></div>
             <div class="pub-body">
               <h3>Weather-Conditioned Multi-graph Network for Ride-Hailing Demand Forecasting</h3>
@@ -289,7 +302,7 @@
               <div class="resources"><a href="https://doi.org/10.1007/978-981-96-0808-9_26" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub">
+        <article class="pub" id="redi">
             <div class="venue">CIKM<small>2024</small></div>
             <div class="pub-body">
               <h3>REDI: Recurrent Diffusion Model for Probabilistic Time Series Forecasting</h3>
@@ -298,7 +311,7 @@
               <div class="resources"><a href="https://doi.org/10.1145/3627673.3679808" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub">
+        <article class="pub" id="mstem">
             <div class="venue">CIKM<small>2024</small></div>
             <div class="pub-body">
               <h3>MSTEM: Masked Spatiotemporal Event Series Modeling for Urban Undisciplined Events Forecasting</h3>
@@ -307,7 +320,7 @@
               <div class="resources"><a href="https://doi.org/10.1145/3627673.3679810" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub" data-systems data-ccfa>
+        <article class="pub" data-systems data-ccfa id="ipoc">
             <div class="venue">KDD<small>2023</small></div>
             <div class="pub-body">
               <h3>IPOC: An Adaptive Interval Prediction Model based on Online Chasing and Conformal Inference for Large-Scale Systems</h3>
@@ -316,7 +329,7 @@
               <div class="resources"><a href="https://doi.org/10.1145/3580305.3599396" target="_blank" rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a></div>
             </div>
           </article>
-        <article class="pub" data-first>
+        <article class="pub" data-first id="urban-events">
             <div class="venue">ICDM<small>2023</small></div>
             <div class="pub-body">
               <h3>Meteorology-Assisted Spatio-Temporal Graph Network for Uncivilized Urban Event Prediction</h3>
@@ -355,16 +368,6 @@
             </ul>
           </div>
         </div>
-      </section>
-    <section id="news">
-        <h2>News</h2>
-        <ul class="news">
-          <li><time>2026.12</time><span>Our paper on meteorology-assisted mobile misconduct prediction was accepted by <b>IEEE TMC</b>.</span></li>
-          <li><time>2026.10</time><span>Our paper on multimodal quality anomaly detection for manufacturing was accepted by <b>Journal of Software (软件学报)</b>.</span></li>
-          <li><time>2026.09</time><span>Joined <b>Tencent TEG, Hunyuan</b> as a research intern (QingYun Program), working on resource management for large-scale AI workloads.</span></li>
-          <li><time>2026.08</time><span>Received the <b>Best Paper Award</b> at the KDD 2026 Workshop on Uncertainty Reasoning and Quantification in Decision Making.</span></li>
-          <li><time>2026.07</time><span>Admitted to the <b>CIE-Tencent Doctoral Incentive Program</b> (Hunyuan Large Model Special Project, top 44 nationwide).</span></li>
-        </ul>
       </section>
     <section id="projects">
         <span class="legacy-anchor" id="research-projects" aria-hidden="true"></span>
