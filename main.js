@@ -56,6 +56,16 @@
   window.addEventListener('scroll', highlight, { passive: true });
   window.addEventListener('resize', highlight);
 
+  const researchToggle = document.querySelector('#research-toggle');
+  if (researchToggle) {
+    researchToggle.hidden = false;
+    researchToggle.addEventListener('click', () => {
+      const expand = researchToggle.getAttribute('aria-expanded') !== 'true';
+      researchToggle.setAttribute('aria-expanded', String(expand));
+      researchToggle.textContent = expand ? 'Show highlights' : 'Show all papers';
+    });
+  }
+
   const filters = document.querySelector('.filters');
   const papers = [...document.querySelectorAll('.pub')];
   const buttons = [...filters.querySelectorAll('button')];
