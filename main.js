@@ -1,40 +1,87 @@
-(function () {
-  var root = document.documentElement;
-  var btn = document.getElementById('theme-toggle');
-  btn.addEventListener('click', function () {
-    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    localStorage.setItem('theme', next);
-  });
-
-  var filterBtns = document.querySelectorAll('.filters button');
-  var pubs = document.querySelectorAll('.pub');
-  filterBtns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      filterBtns.forEach(function (x) { x.classList.remove('active'); });
-      b.classList.add('active');
-      var f = b.getAttribute('data-filter');
-      pubs.forEach(function (p) {
-        var show = f === 'all' || p.hasAttribute('data-' + f);
-        p.classList.toggle('hidden', !show);
-      });
-    });
-  });
-
-  var links = document.querySelectorAll('.nav a');
-  var sections = [];
-  links.forEach(function (a) {
-    var s = document.querySelector(a.getAttribute('href'));
-    if (s) sections.push({ a: a, s: s });
-  });
-  function onScroll() {
-    var y = window.scrollY + 100;
-    var current = null;
-    sections.forEach(function (it) { if (it.s.offsetTop <= y) current = it; });
-    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = sections[sections.length - 1];
-    links.forEach(function (a) { a.classList.remove('active'); });
-    if (current) current.a.classList.add('active');
+(() => {
+  const root = document.documentElement;
+  const theme = document.querySelector('#theme-toggle');
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  function syncTheme() {
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : system.matches;
+    theme.setAttribute('aria-pressed', String(dark));
   }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  syncTheme();
+  theme.hidden = false;
+  system.addEventListener?.('change', syncTheme);
+  theme.addEventListener('click', () => {
+    root.dataset.theme = theme.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+    syncTheme();
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (_) {}
+  });
+
+  const menu = document.querySelector('#menu');
+  const nav = document.querySelector('#nav');
+  const compact = matchMedia('(max-width: 960px)');
+  const toggleMenu = open => {
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+  };
+  menu.hidden = false;
+  root.classList.add('enhanced');
+  menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
+  document.addEventListener('click', event => {
+    if (!menu.contains(event.target)) toggleMenu(false);
+  });
+  document.addEventListener('focusin', event => {
+    if (!event.target.closest('.bar')) toggleMenu(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      toggleMenu(false);
+      menu.focus();
+    }
+  });
+  compact.addEventListener?.('change', () => toggleMenu(false));
+
+  const links = [...nav.querySelectorAll('a')];
+  const sections = links.map(a => document.querySelector(a.hash));
+  let previous;
+  function highlight() {
+    let current = 0;
+    sections.forEach((section, i) => {
+      if (section.getBoundingClientRect().top <= 118) current = i;
+    });
+    if (window.scrollY + window.innerHeight >= root.scrollHeight - 2) current = sections.length - 1;
+    if (previous === current) return;
+    links[previous]?.removeAttribute('aria-current');
+    links[current].setAttribute('aria-current', 'location');
+    previous = current;
+  }
+  window.addEventListener('scroll', highlight, { passive: true });
+  window.addEventListener('resize', highlight);
+
+  const filters = document.querySelector('.filters');
+  const papers = [...document.querySelectorAll('.pub')];
+  const buttons = [...filters.querySelectorAll('button')];
+  const count = document.querySelector('#count');
+  function apply(filter) {
+    let n = 0;
+    papers.forEach(paper => {
+      paper.hidden = filter !== 'all' && !paper.hasAttribute('data-' + filter);
+      if (!paper.hidden) n++;
+    });
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
+    count.textContent = n === papers.length ? `${n} papers` : `${n} of ${papers.length} papers`;
+    highlight();
+  }
+  buttons.forEach(button => button.addEventListener('click', () => apply(button.dataset.filter)));
+  filters.hidden = false;
+  apply('all');
+  function reveal(hash) {
+    const target = document.getElementById(hash.slice(1));
+    if (target?.matches('.pub[hidden]')) {
+      apply('all');
+      target.scrollIntoView();
+    }
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => reveal(link.hash));
+  });
+  window.addEventListener('hashchange', () => reveal(location.hash));
 })();
