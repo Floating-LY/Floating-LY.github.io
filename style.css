@@ -122,6 +122,9 @@ figcaption svg { width: 15px; }
 .study-papers a:is(:hover,:focus-visible) span { text-decoration: underline; }
 .other-work { margin-top: 24px; }
 .other-work h3 { font-size: 21px; }
+@media (min-width: 960px) {
+  .other-work.urban .study-papers { grid-template-columns: 1.2fr 1fr .85fr 1fr; column-gap: 24px; }
+}
 .section-head,.row,.tl-head { justify-content: space-between; gap: 4px 18px; flex-wrap: wrap; }
 .section-head { margin-bottom: 23px; }
 .section-head h2 { margin: 0; }

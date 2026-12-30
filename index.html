@@ -144,7 +144,7 @@
               <path class="signal" fill="var(--signal)" d="M157 21h8l-4 6z"/>
             </svg>
             <h3>LLM evaluation scheduling</h3>
-            <p>I schedule jobs and order requests so shared GPUs spend less time idle and evaluations finish sooner.</p>
+            <p>Coordinating job placement and request ordering to shorten evaluation turnaround on shared GPUs.</p>
             <ul class="study-papers" aria-label="Current work">
               <li><a href="#experience"><span>Tencent Hunyuan</span><small>Ongoing</small></a></li>
             </ul>
@@ -170,9 +170,11 @@
               <circle cx="54" cy="69" r="2.6" class="signal" fill="var(--signal)"/>
             </svg>
             <h3>Inference autoscaling</h3>
-            <p>I forecast demand and latency to decide how much CPU and GPU capacity an inference service needs.</p>
-            <ul class="study-papers" aria-label="Papers on autoscaling">
+            <p>Jointly scaling CPU and GPU capacity with probabilistic demand forecasts to meet latency targets.</p>
+            <ul class="study-papers" aria-label="Papers on autoscaling and the forecasts that guide it">
               <li><a href="#jointscaler"><span>JointScaler</span><small>IJCAI 2026</small></a></li>
+              <li><a href="#stdps"><span>STDPS</span><small>TSC 2026</small></a></li>
+              <li><a href="#online-forecasting"><span>Online forecasting</span><small>TKDE 2026</small></a></li>
               <li><a href="#causalscaler"><span>CausalScaler</span><small>DASFAA 2025</small></a></li>
             </ul>
           </article>
@@ -186,25 +188,28 @@
               <path class="signal" d="M156 24v108" stroke-dasharray="2 3"/>
               <circle class="signal" cx="156" cy="85" r="4" fill="var(--canvas)" stroke-width="2.5"/>
             </svg>
-            <h3>Workload forecasting</h3>
-            <p>I model how traffic flows between microservices to predict future demand and quantify uncertainty.</p>
-            <ul class="study-papers" aria-label="Papers on workload forecasting">
-              <li><a href="#stdps"><span>STDPS</span><small>TSC 2026</small></a></li>
+            <h3 id="forecasting-title">Workload forecasting</h3>
+            <p>Modeling spatiotemporal patterns to forecast microservice workloads, ride demand, and urban events.</p>
+            <ul class="study-papers" aria-label="Workload forecasting: cloud systems and time series">
               <li><a href="#kdd24"><span>STAMP</span><small>KDD 2024</small></a></li>
-              <li><a href="#online-forecasting"><span>Online forecasting</span><small>TKDE 2026</small></a></li>
               <li><a href="#microservice-indicators"><span>Microservice metrics</span><small>WWW 2026</small></a></li>
+              <li><a href="#redi"><span>REDI</span><small>CIKM 2024</small></a></li>
               <li><a href="#ipoc"><span>IPOC</span><small>KDD 2023</small></a></li>
             </ul>
           </article>
         </div>
-        <div class="other-work">
-          <h3>Time series, urban sensing &amp; manufacturing</h3>
+        <div class="other-work urban" aria-labelledby="forecasting-title urban-title" role="group">
+          <h3 id="urban-title">Workload forecasting · Urban applications</h3>
           <ul class="study-papers">
-            <li><a href="#redi"><span>REDI</span><small>CIKM 2024</small></a></li>
-            <li><a href="#ride-hailing"><span>Ride-hailing demand</span><small>ICSOC 2024</small></a></li>
             <li><a href="#mobile-misconduct"><span>Mobile misconduct</span><small>TMC 2027</small></a></li>
+            <li><a href="#ride-hailing"><span>Ride demand</span><small>ICSOC 2024</small></a></li>
             <li><a href="#mstem"><span>MSTEM</span><small>CIKM 2024</small></a></li>
-            <li><a href="#urban-events"><span>Urban event prediction</span><small>ICDM 2023</small></a></li>
+            <li><a href="#urban-events"><span>Urban events</span><small>ICDM 2023</small></a></li>
+          </ul>
+        </div>
+        <div class="other-work">
+          <h3>Related work · Sensor patrols &amp; manufacturing</h3>
+          <ul class="study-papers">
             <li><a href="#timely-watchers"><span>Timely Watchers</span><small>WASA 2025</small></a></li>
             <li><a href="#multimodal-detection"><span>Multimodal detection</span><small>JoS 2026</small></a></li>
             <li><a href="#dbe-net"><span>DBE-Net</span><small>UDM@KDD 2026</small></a></li>
